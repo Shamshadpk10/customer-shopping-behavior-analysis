@@ -3,6 +3,11 @@
 An end-to-end data analytics project analyzing customer shopping behavior using Python, PostgreSQL, and Power BI to generate actionable business insights.
 
 ---
+## 📊 Dashboard Preview
+
+![Dashboard](dashboard.png)
+
+---
 
 ## 📌 Project Overview
 
@@ -72,11 +77,7 @@ Some of the key business questions answered:
 
 ---
 
-## 📊 Dashboard Preview
 
-![Dashboard](dashboard.png)
-
----
 
 ## 💡 Business Recommendations
 
